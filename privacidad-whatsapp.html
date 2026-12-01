@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aviso de privacidad | naturelab_test</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #202524; background: #f6f8f7; }
+    body { margin: 0; }
+    main { box-sizing: border-box; max-width: 48rem; margin: 0 auto; padding: 3rem 1.25rem; line-height: 1.65; }
+    h1, h2 { line-height: 1.25; }
+    h1 { font-size: clamp(2rem, 5vw, 3rem); }
+    h2 { font-size: 1.3rem; margin-top: 2rem; }
+    a { color: #1b5e47; text-underline-offset: .15em; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Aviso de privacidad de naturelab_test</h1>
+  <p>Este aviso aplica al bot de WhatsApp <strong>naturelab_test</strong>, una prueba con remitentes autorizados y registros ficticios.</p>
+
+  <h2>Responsable y contacto</h2>
+  <ul>
+    <li><strong>Responsable del tratamiento.</strong> Naturelab.</li>
+    <li><strong>Domicilio.</strong> Carril 5, C.P. 09360, Ciudad de México, México.</li>
+    <li><strong>Contacto de privacidad.</strong> <a href="mailto:santya.2003.06@gmail.com">santya.2003.06@gmail.com</a>.</li>
+  </ul>
+
+  <h2>Datos y finalidades</h2>
+  <p>El bot recibe el número de WhatsApp del remitente, el texto y datos técnicos del mensaje, como su identificador. Usa el número para comprobar si el remitente está autorizado y para enviarle la respuesta. Usa el texto para entender la consulta y buscar coincidencias en una hoja de prueba. Usa el identificador para reducir respuestas duplicadas.</p>
+  <p>Usa preguntas con datos ficticios. Evita incluir datos personales, sensibles o confidenciales en el texto de la consulta.</p>
+
+  <h2>Servicios que intervienen</h2>
+  <ul>
+    <li><strong>WhatsApp Cloud API (Meta).</strong> Entrega los mensajes al backend y envía las respuestas al remitente. <a href="https://www.whatsapp.com/legal/privacy-policy">Política de privacidad de WhatsApp</a>.</li>
+    <li><strong>ngrok.</strong> Transporta las solicitudes HTTPS de Meta al backend. Durante las pruebas, el inspector local de ngrok puede mostrar el contenido de solicitudes y respuestas. <a href="https://ngrok.com/privacy">Política de privacidad de ngrok</a>.</li>
+    <li><strong>Google Gemini API.</strong> Para preguntas en lenguaje natural, el backend envía el texto de la pregunta y los encabezados de la hoja. Las filas de la hoja se consultan en el backend. En el nivel gratuito Google puede usar las entradas y salidas para mejorar sus productos, incluso con revisión humana. <a href="https://aistudio.google.com/docs/terms#data-use-unpaid">Términos de la API de Gemini</a>.</li>
+  </ul>
+
+  <h2>Conservación durante la prueba</h2>
+  <p>El backend mantiene temporalmente en memoria los identificadores de mensajes ya respondidos, hasta siete días o hasta que se reinicie el servicio. El código del bot no guarda un historial de conversaciones en una base de datos. Los servicios externos aplican sus propias condiciones de conservación.</p>
+
+  <h2 id="eliminacion-de-datos">Derechos y eliminación de datos</h2>
+  <p>Para solicitar acceso, rectificación, cancelación, oposición, eliminación de datos o una limitación de su uso, escribe al contacto de privacidad indicado arriba. Incluye el derecho que deseas ejercer, una descripción de los datos y un medio de respuesta. Si hace falta verificar tu identidad, el responsable te indicará cómo hacerlo por un canal adecuado.</p>
+
+  <h2>Cambios a este aviso</h2>
+  <p>Las actualizaciones se publicarán en esta página junto con la fecha de la última revisión.</p>
+  <p>Última actualización <time datetime="2026-12-01">1 de diciembre de 2026</time>.</p>
+</main>
+</body>
+</html>
